@@ -1,0 +1,9 @@
+customer_id,email,first_name,last_name,signup_date,plan,mrr
+1,alice@example.com,Alice,Smith,2024-01-15,pro,299.00
+2,bob@example.com,Bob,Jones,2024-02-03,starter,49.00
+3,not-an-email,Carol,White,2024-03-10,pro,299.00
+4,dave@example.com,D,Brown,2024-04-01,enterprise,999.00
+5,eve@example.com,Eve,Davis,2024-05-20,unknown,0
+6,frank@example.com,Frank,Miller,not-a-date,free,
+7,grace@example.com,Grace,Wilson,2024-06-30,free,
+1,alice@example.com,Alice,Smith,2024-01-15,pro,299.00
